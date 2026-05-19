@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Velvet Diary</title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;700&family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="sparkle">✦</div>
+    <p>Entering Velvet Diary...</p>
+  </div>
+
+  <!-- PARTICLES -->
+  <div class="particles"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h1>Velvet Diary</h1>
+
+      <div class="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="#templates">Templates</a>
+        <a href="#folders">Folders</a>
+        <a href="#photo-collage">Photos</a>
+        <a href="#music">Music</a>
+        <a href="#newsletter">Subscribe</a>
+      </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="search thoughts..." />
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="hero-text">
+
+      <p class="small-title">
+        dreamy digital sanctuary
+      </p>
+
+      <h2>
+        an open diary dipped in blush pink & lavender.
+      </h2>
+
+      <p class="hero-description">
+        A cinematic little universe for emotional honesty,
+        poetry, fashion obsessions, playlists,
+        late-night thoughts, and beautiful chaos.
+      </p>
+
+      <div class="quote-box">
+        <p id="rotating-quote"></p>
+      </div>
+
+      <div class="hero-buttons">
+        <button id="enter-diary">Enter the Diary</button>
+        <button class="secondary-btn" id="explore-aesthetics">
+          Explore Aesthetics
+        </button>
+      </div>
+
+    </div>
+
+    <!-- PROFILE PHOTO -->
+    <div class="profile-card">
+
+      <div class="profile-image">
+        <img src="limones.jpg" alt="Profile photo" />
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="mood-card">
+      <h3>Current Mood</h3>
+
+      <div class="mood-bar">
+        <div class="mood-fill"></div>
+      </div>
+
+      <p>
+        emotionally reflective but inspired ✦
+      </p>
+    </div>
+
+    <div class="mini-update">
+      <h3>Mini Update</h3>
+
+      <p>
+        redesigning my emotional trash box while listening to melancholic jazz.
+      </p>
+    </div>
+
+  </aside>
+
+  <!-- SECTIONS -->
+  <section class="folder-section">
+    <a id="folders"></a>
+
+    <h2>folders inside the diary</h2>
+
+    <div class="folder-grid">
+
+      <div class="folder-card">
+        <h3>Open Diary</h3>
+        <p>
+          late-night thoughts, growth, tiny observations,
+          and vulnerable reflections.
+        </p>
+      </div>
+
+      <div class="folder-card">
+        <h3>Fashion Fixations</h3>
+        <p>
+          coquette aesthetics, perfumes, tes,
+          jewelry archives, and feminine style.
+        </p>
+      </div>
+
+      <div class="folder-card dark-card">
+        <h3>Emotional Trash Box</h3>
+        <p>
+          heartbreaks, messy emotions, healing journeys,
+          overthinking spirals, and raw writing.
+        </p>
+      </div>
+
+      <div class="folder-card">
+        <h3>Soft Girl Intelligence</h3>
+        <p>
+          emotional intelligence, persuasion,
+          introversion, femininity, and social dynamics.
+        </p>
+      </div>
+
+      <div class="folder-card">
+        <h3>Digital Scrapbook</h3>
+        <p>
+          screenshots, doodles, playlists,
+          internet finds, poetry snippets, and cute chaos.
+        </p>
+      </div>
+
+      <div class="folder-card">
+        <h3>Letters Never Sent</h3>
+        <p>
+          confessions, unsent messages,
+          romantic prose, and emotional vulnerability.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- TEMPLATES GALLERY -->
+  <section class="templates-section" id="templates">
+
+    <h2>Template Gallery</h2>
+
+    <p class="templates-intro">Quick-start templates you can open, customize, and save — designed to be minimal and user-friendly.</p>
+
+    <div class="template-grid" role="list">
+
+      <a class="template-card" role="listitem" href="templates/template1.html" aria-label="Open personal diary template">
+        <h3>Personal Diary</h3>
+        <p>Simple entry layout focused on daily reflection.</p>
+      </a>
+
+      <a class="template-card" role="listitem" href="templates/template2.html" aria-label="Open scrapbook template">
+        <h3>Scrapbook</h3>
+        <p>Image-forward layout for collages and mood boards.</p>
+      </a>
+
+      <a class="template-card" role="listitem" href="templates/imge2.html" aria-label="Open image gallery 2 template">
+        <h3>Image Gallery 2</h3>
+        <p>Clean image showcase with captions and filters.</p>
+      </a>
+
+      <a class="template-card" role="listitem" href="templates/imge3.html" aria-label="Open image gallery 3 template">
+        <h3>Image Gallery 3</h3>
+        <p>Grid-based photo collection with mood notes.</p>
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- PHOTO COLLAGE -->
+  <section class="photo-collage">
+
+    <div class="imge 3">photo memory</div>
+    <div class="imge 2">photo memory</div>
+    <div class="photo-box">photo memory</div>
+    <div class="photo-box">photo memory</div>
+
+  </section>
+
+  <!-- MUSIC -->
+  <section class="music-section">
+
+    <div class="music-card">
+      <h2>music corner</h2>
+
+      <div class="song">
+        <div>
+          <h4>late night lavender</h4>
+          <p>dream pop playlist</p>
+        </div>
+
+        <button>play</button>
+      </div>
+
+      <div class="song">
+        <div>
+          <h4>soft heartbreak jazz</h4>
+          <p>midnight reflections</p>
+        </div>
+
+        <button>play</button>
+      </div>
+    </div>
+
+    <div class="obsession-card">
+      <h2>currently obsessed with</h2>
+
+      <div class="tags">
+        <span>vintage perfume</span>
+        <span>lavender tea</span>
+        <span>soft jazz</span>
+        <span>pink stationery</span>
+        <span>psychology books</span>
+        <span>late-night cafes</span>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+
+    <h2>subscribe to the velvet universe.</h2>
+
+    <p>
+      Receive diary updates, playlists,
+      aesthetic obsessions, and soft reflections.
+    </p>
+
+    <div class="newsletter-form">
+
+      <input type="email" placeholder="enter your email"/>
+
+      <button>subscribe ✦</button>
+
+    </div>
+
+    <div class="subscriber-count">
+      12,847 soft souls subscribed
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="socials">
+      <a href="#">Instagram</a>
+      <a href="#">Pinterest</a>
+      <a href="#">Spotify</a>
+      <a href="#">TikTok</a>
+    </div>
+
+    <p>
+      Velvet Diary © 2026 —
+      designed like a cinematic emotional scrapbook.
+    </p>
+
+  </footer>
+
+  <script src="java.js"></script>
+
+</body>
+</html>
